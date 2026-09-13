@@ -47493,3 +47493,7 @@ Tetrahedra
 2199 2350 6259 1809 1 
 
 End
+//+
+Physical Surface(13) = {3};
+//+
+Physical Surface(14) = {10};

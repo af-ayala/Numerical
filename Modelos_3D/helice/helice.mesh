@@ -47503,3 +47503,45 @@ Physical Surface(14) = {12};
 Physical Surface(15) = {10};
 //+
 Physical Volume(16) = {1};
+//+
+Physical Surface(13) = {3};
+//+
+Physical Surface(13) = {3};
+//+
+Physical Surface(14) = {10};
+//+
+Physical Surface(15) = {12};
+//+
+Physical Volume(16) = {1};
+//+
+Physical Surface(13) = {3};
+//+
+Physical Surface(13) = {12};
+//+
+Physical Surface(14) = {3};
+//+
+Physical Surface(15) = {10};
+//+
+Physical Surface(16) = {10};
+//+
+Physical Surface(16) -= {10};
+//+
+Physical Volume(17) = {1};
+//+
+Hide "*";
+//+
+Show {
+  Volume{1}; 
+}
+//+
+Hide "*";
+//+
+Show {
+  Volume{1}; 
+}
+//+
+Physical Surface(13) = {3};
+//+
+Physical Surface(13) = {3};
+//+
+Physical Volume(14) = {1};

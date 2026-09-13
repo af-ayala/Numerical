@@ -17,8 +17,3 @@ Line(4) = {4, 1};
 Line Loop(1) = {1, 2, 3, 4};
 
 Plane Surface(1) = {1};
-
-// Malla 2D
-
-// Mesh 2;
-// SetFactory("OpenCASCADE");

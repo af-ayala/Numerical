@@ -5,7 +5,9 @@
 // ================================================
 
 // Definir el dominio y malla
-mesh Th = square(50,50);
+mesh Th = square(200,200);
+plot(Th);
+
 
 // Definir el espacio funcional de prueba (H)
 fespace Vh(Th, P1);
@@ -28,4 +30,23 @@ plot(u);
 
 // Verificación
 cout << "Verificando u(0.5,0.5) = " << u(0.5,0.5) << endl;
-cout << "Verificando u(0.23,0.15) = " << u(0.23,0.15) << endl;
+cout << "Verificando u(0.3,0.35) = " << u(0.3,0.35) << endl;
+
+
+
+// ================================================
+// Evaluar u a lo largo de la recta x=y
+// 50 puntos de 0 a 1
+// ================================================
+int N = 50;
+real dx = 1.0/(N-1);
+
+for(int i=0; i<N; i++)
+{
+    real xy = i*dx;
+    real val = u(xy, xy);
+    if(i<N-1)
+        cout << val << ", ";
+    else
+        cout << val << endl; // último valor sin coma
+}
