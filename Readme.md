@@ -67,13 +67,13 @@ python3 poisson_fenics.py
 
 https://youtu.be/wFh5gPv_R2c
 
-# Instalar FreeFem en Windows
+# Instalar FreeFem++ en Windows
 
 1. Descargar el ejecutable y seguir los pasos de instalación
 https://www.ljll.fr/lehyaric/ffcs/install.php
 
 
-# Instalar FreeFem en Ubuntu
+# Instalar FreeFem++ en Ubuntu
 
 1. Descargamos el instalador '.deb'
 
