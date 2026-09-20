@@ -73,7 +73,7 @@ https://youtu.be/wFh5gPv_R2c
 https://www.ljll.fr/lehyaric/ffcs/install.php
 
 
-# Instalar FreeFem++ en Ubuntu
+# Instalar FreeFem++ en Ubuntu - Opción 1
 
 1. Descargamos el instalador '.deb'
 
@@ -82,6 +82,25 @@ https://www.ljll.fr/lehyaric/ffcs/install.php
 3. Probar que funcione, desde tu terminal corre:
 ~~~
 FreeFem++ Numerical/FreeFem/poisson_2D_pez.edp
+~~~
+
+# Instalar FreeFem++ en Ubuntu - Opción 2
+
+~~~
+sudo apt update
+sudo apt install freefem++
+~~~
+
+Para comprobar use `FreeFem++ -v`
+
+Conectar  su carpeta de archivos:
+~~~
+cd /mnt/...
+~~~
+
+Correr un prueba:
+~~~
+FreeFem++ poisson_2D.edp
 ~~~
 
 
